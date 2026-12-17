@@ -106,7 +106,7 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: app
-          file: Dockerfile
+          file: app/Dockerfile
           push: true
           build-args: |
             BUILD_SHA=${{ github.sha }}
